@@ -1,0 +1,80 @@
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.main-body{
+    display: flex;
+    width: 800px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 6px #ccc;
+}
+
+.left{
+    width: 50%;
+    text-align: center;
+    background-color: rgb(158, 75, 15);
+    color: #fff4e4;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    box-sizing: border-box;
+    padding: 50px 20px;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.right{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    box-sizing: border-box;
+    padding: 20px 50px;
+    background-color: #fff4e4;
+    color: rgb(158, 75, 15);
+}
+
+.row{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid rgb(158, 75, 15);
+    background-color: rgb(158, 75, 15);
+    color: #fff4e4;
+    border-radius: 30px;
+    position: relative;
+    z-index: 0;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.row::after{
+    content: '';
+    width: 0%;
+    height: 100%;
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    transition: 300ms ease-in-out;
+    background-color: #fff4e4;
+    border-radius: 30px;
+}
+
+.row:hover::after{
+    width: 100%;
+}
+
+.row:hover{
+    color: rgb(158, 75, 15);
+}

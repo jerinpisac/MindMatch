@@ -1,0 +1,17 @@
+<div class="body">
+    <div class="main-body">
+        <h2>Enjoy the game</h2>
+        <div class="game">
+            <div *ngFor="let row of medium; let i = index">
+                <div class="col" *ngFor="let col of row; let j = index">
+                    @if (!this.mediumBool[j][i]) {
+                        <div (click)="onClick(j,i)" class="box"></div>
+                    }
+                    @else {
+                        <img [src]="this.medium[j][i]" alt="">
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
